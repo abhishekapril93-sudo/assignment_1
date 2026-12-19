@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore the World – Responsive Tourism Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Featured Destinations</p>
+      <h1>Explore the World</h1>
+      <p class="subtitle">
+        Handpicked destinations with unforgettable scenery, culture, and experiences.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="cards-section" aria-label="Featured travel destinations">
+      <div class="card-grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="card-image">
+            <img
+              src="images/santorini.jpg"
+              alt="Whitewashed cliffside buildings and blue domes overlooking the Aegean Sea in Santorini, Greece"
+            >
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">Santorini, Greece</h2>
+            <p class="card-description">
+              Famous for its whitewashed villages perched above volcanic cliffs, cobalt-blue
+              domes, and sweeping Aegean sunsets in the heart of the Cyclades.
+            </p>
+            <button class="btn" type="button" data-destination="santorini">
+              Read More
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="card-image">
+            <img
+              src="images/kyoto.jpg"
+              alt="Traditional wooden pagoda surrounded by blooming cherry blossom trees in Kyoto, Japan"
+            >
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">Kyoto, Japan</h2>
+            <p class="card-description">
+              A timeless cultural capital filled with serene temples, bamboo groves, wooden
+              teahouses, and cherry blossom lanes that glow each spring.
+            </p>
+            <button class="btn" type="button" data-destination="kyoto">
+              Read More
+            </button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="card-image">
+            <img
+              src="images/banff.jpg"
+              alt="Turquoise glacial lake reflecting snow-capped mountains in Banff National Park, Canada"
+            >
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">Banff, Canada</h2>
+            <p class="card-description">
+              Nestled in the Canadian Rockies, Banff offers turquoise glacial lakes, towering
+              alpine peaks, evergreen trails, and crisp mountain air year-round.
+            </p>
+            <button class="btn" type="button" data-destination="banff">
+              Read More
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Responsive Card Layout &middot; HTML5 &amp; CSS3 Media Queries</p>
+    </div>
+  </footer>
+
+  <!-- Interactive detail modal for the "Read More" buttons -->
+  <div class="modal-backdrop" id="destination-modal" hidden>
+    <div
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-description"
+    >
+      <button class="modal-close" type="button" id="modal-close" aria-label="Close modal">
+        &times;
+      </button>
+      <img id="modal-image" class="modal-image" src="" alt="">
+      <div class="modal-body">
+        <p class="modal-meta" id="modal-meta"></p>
+        <h2 id="modal-title"></h2>
+        <p id="modal-description"></p>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
